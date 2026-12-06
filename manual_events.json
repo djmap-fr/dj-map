@@ -916,6 +916,76 @@
    "country": "Espagne",
    "lat": 41.57,
    "lon": 2.2611
+  },
+  "pachaibiza": {
+   "n": "Pacha Ibiza",
+   "city": "Ibiza",
+   "country": "Espagne",
+   "lat": 38.9157,
+   "lon": 1.44
+  },
+  "dc10": {
+   "n": "DC-10",
+   "city": "Ibiza",
+   "country": "Espagne",
+   "lat": 38.880263,
+   "lon": 1.392643
+  },
+  "savaya": {
+   "n": "Savaya Bali",
+   "city": "Uluwatu",
+   "country": "Indonésie",
+   "lat": -8.8156,
+   "lon": 115.0877
+  },
+  "deschorre": {
+   "n": "De Schorre (Tomorrowland)",
+   "city": "Boom",
+   "country": "Belgique",
+   "lat": 51.0905,
+   "lon": 4.3855
+  },
+  "giza": {
+   "n": "Pyramides de Gizeh",
+   "city": "Gizeh",
+   "country": "Égypte",
+   "lat": 29.9792,
+   "lon": 31.1342
+  },
+  "phxraceway": {
+   "n": "Phoenix Raceway",
+   "city": "Avondale",
+   "country": "États-Unis",
+   "lat": 33.3764,
+   "lon": -112.3115
+  },
+  "desakitsune": {
+   "n": "Desa Kitsune Canggu",
+   "city": "Canggu",
+   "country": "Indonésie",
+   "lat": -8.6586,
+   "lon": 115.1316
+  },
+  "baba": {
+   "n": "Baba Beach Club Natai",
+   "city": "Natai (Phuket)",
+   "country": "Thaïlande",
+   "lat": 8.4333,
+   "lon": 98.2667
+  },
+  "ifema": {
+   "n": "IFEMA Madrid, Pavillon 12",
+   "city": "Madrid",
+   "country": "Espagne",
+   "lat": 40.4636,
+   "lon": -3.6162
+  },
+  "melb": {
+   "n": "Melbourne (lieu à confirmer)",
+   "city": "Melbourne",
+   "country": "Australie",
+   "lat": -37.8136,
+   "lon": 144.9631
   }
  },
  "events": [
@@ -1261,6 +1331,255 @@
    "venue": "f_circuitbcn",
    "date": "2027-01-01",
    "ticketUrl": "https://www.google.com/search?q=elrow%20Unreal%20New%20Years%20Day%20Rave%202027%20Barcelona%20Circuit%20tickets",
+   "festival": true,
+   "style": "tech"
+  },
+  {
+   "dj": "Circoloco New Year's Day",
+   "venue": "dc10",
+   "date": "2027-01-01",
+   "ticketUrl": "https://www.google.com/search?q=Circoloco%20New%20Year%27s%20Day%202027%20DC-10%20tickets",
+   "festival": true,
+   "style": "tech"
+  },
+  {
+   "dj": "Silva Bumpa",
+   "venue": "dc10",
+   "date": "2027-01-01",
+   "ticketUrl": "https://www.google.com/search?q=Silva%20Bumpa%20DC-10%202027-01-01%20tickets"
+  },
+  {
+   "dj": "Music On New Year's Eve",
+   "venue": "pachaibiza",
+   "date": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=Music%20On%20New%20Year%27s%20Eve%20Pacha%20Ibiza%202026%20tickets",
+   "festival": true,
+   "style": "tech"
+  },
+  {
+   "dj": "Marco Carola",
+   "venue": "pachaibiza",
+   "date": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=Marco%20Carola%20Pacha%20Ibiza%202026-12-31%20tickets"
+  },
+  {
+   "dj": "Seth Troxler",
+   "venue": "pachaibiza",
+   "date": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=Seth%20Troxler%20Pacha%20Ibiza%202026-12-31%20tickets"
+  },
+  {
+   "dj": "Ilario Alicante",
+   "venue": "pachaibiza",
+   "date": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=Ilario%20Alicante%20Pacha%20Ibiza%202026-12-31%20tickets"
+  },
+  {
+   "dj": "Savaya Bali NYE",
+   "venue": "savaya",
+   "date": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=Savaya%20Bali%20New%20Year%27s%20Eve%202026%20tickets",
+   "festival": true,
+   "style": "tech"
+  },
+  {
+   "dj": "Carl Cox",
+   "venue": "savaya",
+   "date": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=Carl%20Cox%20Savaya%20Bali%202026-12-31%20tickets"
+  },
+  {
+   "dj": "Nic Fanciulli",
+   "venue": "savaya",
+   "date": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=Nic%20Fanciulli%20Savaya%20Bali%202026-12-31%20tickets"
+  },
+  {
+   "dj": "Prospa",
+   "venue": "savaya",
+   "date": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=Prospa%20Savaya%20Bali%202026-12-31%20tickets"
+  },
+  {
+   "dj": "Rampa",
+   "venue": "savaya",
+   "date": "2026-12-30",
+   "ticketUrl": "https://www.google.com/search?q=Rampa%20Savaya%20Bali%202026-12-30%20tickets"
+  },
+  {
+   "dj": "Jan Blomqvist",
+   "venue": "savaya",
+   "date": "2026-12-27",
+   "ticketUrl": "https://www.google.com/search?q=Jan%20Blomqvist%20Savaya%20Bali%202026-12-27%20tickets"
+  },
+  {
+   "dj": "Meduza",
+   "venue": "savaya",
+   "date": "2027-01-01",
+   "ticketUrl": "https://www.google.com/search?q=Meduza%20Savaya%20Bali%202027-01-01%20tickets"
+  },
+  {
+   "dj": "Carl Cox",
+   "venue": "desakitsune",
+   "date": "2027-01-05",
+   "ticketUrl": "https://www.google.com/search?q=Carl%20Cox%20Desa%20Kitsune%20Canggu%202027-01-05%20tickets"
+  },
+  {
+   "dj": "Decadence Arizona",
+   "venue": "phxraceway",
+   "date": "2026-12-30",
+   "end": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=Decadence%20Arizona%202026%20tickets",
+   "festival": true,
+   "style": "edm"
+  },
+  {
+   "dj": "Eli Brown",
+   "venue": "phxraceway",
+   "date": "2026-12-30",
+   "end": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=Eli%20Brown%20Phoenix%20Raceway%202026-12-30%20tickets"
+  },
+  {
+   "dj": "I Hate Models",
+   "venue": "phxraceway",
+   "date": "2026-12-30",
+   "end": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=I%20Hate%20Models%20Phoenix%20Raceway%202026-12-30%20tickets"
+  },
+  {
+   "dj": "Chris Lake",
+   "venue": "phxraceway",
+   "date": "2026-12-30",
+   "end": "2026-12-31",
+   "ticketUrl": "https://www.google.com/search?q=Chris%20Lake%20Phoenix%20Raceway%202026-12-30%20tickets"
+  },
+  {
+   "dj": "Tomorrowland Belgique (week-end 1)",
+   "venue": "deschorre",
+   "date": "2027-07-16",
+   "end": "2027-07-18",
+   "ticketUrl": "https://www.tomorrowland.com",
+   "festival": true,
+   "style": "edm"
+  },
+  {
+   "dj": "Tomorrowland Belgique (week-end 2)",
+   "venue": "deschorre",
+   "date": "2027-07-23",
+   "end": "2027-07-25",
+   "ticketUrl": "https://www.tomorrowland.com",
+   "festival": true,
+   "style": "edm"
+  },
+  {
+   "dj": "Anyma",
+   "venue": "zamnatulum",
+   "date": "2027-01-04",
+   "ticketUrl": "https://www.google.com/search?q=Anyma%20Zamna%20Tulum%202027-01-04%20tickets"
+  },
+  {
+   "dj": "Black Coffee",
+   "venue": "zamnatulum",
+   "date": "2027-01-06",
+   "ticketUrl": "https://www.google.com/search?q=Black%20Coffee%20Zamna%20Tulum%202027-01-06%20tickets"
+  },
+  {
+   "dj": "Adam Port",
+   "venue": "zamnatulum",
+   "date": "2027-01-10",
+   "ticketUrl": "https://www.google.com/search?q=Adam%20Port%20Zamna%20Tulum%202027-01-10%20tickets"
+  },
+  {
+   "dj": "Anyma",
+   "venue": "giza",
+   "date": "2027-03-19",
+   "ticketUrl": "https://www.google.com/search?q=Anyma%20Pyramides%20de%20Gizeh%202027-03-19%20tickets"
+  },
+  {
+   "dj": "Anyma",
+   "venue": "giza",
+   "date": "2027-03-26",
+   "ticketUrl": "https://www.google.com/search?q=Anyma%20Pyramides%20de%20Gizeh%202027-03-26%20tickets"
+  },
+  {
+   "dj": "Paul Kalkbrenner",
+   "venue": "f_hibern",
+   "date": "2027-03-20",
+   "ticketUrl": "https://www.google.com/search?q=Paul%20Kalkbrenner%20Pas%20de%20la%20Casa%20%28Grandvalira%29%202027-03-20%20tickets"
+  },
+  {
+   "dj": "Max Dean",
+   "venue": "f_snowb",
+   "date": "2027-04-05",
+   "end": "2027-04-10",
+   "ticketUrl": "https://www.google.com/search?q=Max%20Dean%20Mayrhofen%202027-04-05%20tickets"
+  },
+  {
+   "dj": "Circoloco Thaïlande (semaine 1)",
+   "venue": "baba",
+   "date": "2027-01-09",
+   "ticketUrl": "https://www.google.com/search?q=Circoloco%20Thailand%202027%20Baba%20Beach%20Natai%20tickets",
+   "festival": true,
+   "style": "tech"
+  },
+  {
+   "dj": "Circoloco Thaïlande (semaine 2)",
+   "venue": "baba",
+   "date": "2027-01-16",
+   "ticketUrl": "https://www.google.com/search?q=Circoloco%20Thailand%202027%20Baba%20Beach%20Natai%20tickets",
+   "festival": true,
+   "style": "tech"
+  },
+  {
+   "dj": "Circoloco Thaïlande (semaine 3)",
+   "venue": "baba",
+   "date": "2027-01-23",
+   "ticketUrl": "https://www.google.com/search?q=Circoloco%20Thailand%202027%20Baba%20Beach%20Natai%20tickets",
+   "festival": true,
+   "style": "tech"
+  },
+  {
+   "dj": "Jamie Jones",
+   "venue": "baba",
+   "date": "2027-01-09",
+   "end": "2027-01-23",
+   "ticketUrl": "https://www.google.com/search?q=Jamie%20Jones%20Circoloco%20Thailand%202027%20Baba%20Beach"
+  },
+  {
+   "dj": "Mochakk",
+   "venue": "baba",
+   "date": "2027-01-09",
+   "end": "2027-01-23",
+   "ticketUrl": "https://www.google.com/search?q=Mochakk%20Circoloco%20Thailand%202027%20Baba%20Beach"
+  },
+  {
+   "dj": "Sven Väth",
+   "venue": "baba",
+   "date": "2027-01-09",
+   "end": "2027-01-23",
+   "ticketUrl": "https://www.google.com/search?q=Sven%20V%C3%A4th%20Circoloco%20Thailand%202027%20Baba%20Beach"
+  },
+  {
+   "dj": "Seth Troxler",
+   "venue": "baba",
+   "date": "2027-01-09",
+   "end": "2027-01-23",
+   "ticketUrl": "https://www.google.com/search?q=Seth%20Troxler%20Circoloco%20Thailand%202027%20Baba%20Beach"
+  },
+  {
+   "dj": "Circoloco Madrid",
+   "venue": "ifema",
+   "date": "2027-02-13",
+   "ticketUrl": "https://www.google.com/search?q=Circoloco%20Madrid%202027%20IFEMA%20entradas",
+   "festival": true,
+   "style": "tech"
+  },
+  {
+   "dj": "Circoloco Melbourne",
+   "venue": "melb",
+   "date": "2027-01-23",
+   "ticketUrl": "https://www.google.com/search?q=Circoloco%20Melbourne%202027%20tickets",
    "festival": true,
    "style": "tech"
   }
